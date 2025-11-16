@@ -1,0 +1,26 @@
+# Delta-035
+## Overview
+
+
+## How to Play
+
+
+## Credits
+- **Story & Script:** blueheart / Arisha Islam
+- **Music & Audio** blueheart / Arisha Islam
+- **Art & Effects** blueheart / Arisha Islam
+- **Programming** blueheart / Arisha Islam
+
+### Find Me on Social Media
+- **GitHub**:
+- **YouTube**:
+- **Insta**:
+
+## Contact
+Find any bugs? Have any inquiries? Contact me at **arislam.cs28@gmail.com**
+
+## Version History
+### V1.0
+- Game fully released.
+- All endgames present.
+- All Routes present.

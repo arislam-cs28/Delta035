@@ -12,9 +12,12 @@ label start:
 
     default persistent.timeline = 0
     $ persistent.timeline = 0
+
+    default persistent.main_complete = false
     $ part = 0
 
-    if persistent.timeline = 0:
+    if persistent.main_complete = false:
+        if persistent.timeline = 0:
         
         $ part = 1
         call pt1_main
@@ -24,6 +27,8 @@ label start:
 
         $ part = 3
         call pt3_main
+
+    elif persistent.main_complete = true:
 
 
     return
