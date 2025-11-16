@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/script.rpy", line 23: if statement expects a non-empty block.
+    if persistent.timeline == 0:
+                                ^
+
+Ren'Py Version: Ren'Py 8.3.7.25031702
+Sun Nov 16 02:03:19 2025

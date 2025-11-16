@@ -4,6 +4,7 @@
 # name of the character.
 
 define e = Character("Eileen")
+define mc = Character(_("[playerName]"), color="#8383d8")
 
 
 # The game starts here.
@@ -16,19 +17,15 @@ label start:
     default persistent.main_complete = false
     $ part = 0
 
-    if persistent.main_complete = false:
-        if persistent.timeline = 0:
+    # call trigger()
+
+    if persistent.main_complete == false:
+        if persistent.timeline == 0:
         
-        $ part = 1
-        call pt1_main
+            $ part = 1
+            call pt1_main
 
-        $ part = 2
-        call pt2_main
-
-        $ part = 3
-        call pt3_main
-
-    elif persistent.main_complete = true:
-
+    elif persistent.main_complete == true:
+        pass
 
     return

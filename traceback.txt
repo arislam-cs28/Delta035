@@ -1,0 +1,28 @@
+﻿I'm sorry, but an uncaught exception occurred.
+
+While running game code:
+  File "game/script.rpy", line 17, in script
+    default persistent.main_complete = false
+  File "game/script.rpy", line 17, in execute
+    default persistent.main_complete = false
+  File "game/script.rpy", line 17, in <module>
+    default persistent.main_complete = false
+NameError: name 'false' is not defined
+
+-- Full Traceback ------------------------------------------------------------
+
+Full traceback:
+  File "game/script.rpy", line 17, in script
+    default persistent.main_complete = false
+  File "game/script.rpy", line 17, in execute
+    default persistent.main_complete = false
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1211, in py_eval_bytecode
+    return eval(bytecode, globals, locals)
+  File "game/script.rpy", line 17, in <module>
+    default persistent.main_complete = false
+NameError: name 'false' is not defined
+
+Linux-6.6.88-08646-g082267a5c5ac-x86_64-with-glibc2.36 x86_64
+Ren'Py 8.3.7.25031702
+Delta035 1.0
+Sun Nov 16 02:03:49 2025
