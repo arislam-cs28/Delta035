@@ -7,9 +7,9 @@
 
 ## Credits
 - **Story & Script:** blueheart / Arisha Islam
-- **Music & Audio** blueheart / Arisha Islam
-- **Art & Effects** blueheart / Arisha Islam
-- **Programming** blueheart / Arisha Islam
+- **Music & Audio:** blueheart / Arisha Islam
+- **Art & Effects:** blueheart / Arisha Islam
+- **Programming:** blueheart / Arisha Islam
 
 ### Find Me on Social Media
 - **GitHub**:

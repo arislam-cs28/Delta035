@@ -1,28 +1,45 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
 While running game code:
-  File "game/script.rpy", line 17, in script
-    default persistent.main_complete = false
-  File "game/script.rpy", line 17, in execute
-    default persistent.main_complete = false
-  File "game/script.rpy", line 17, in <module>
-    default persistent.main_complete = false
-NameError: name 'false' is not defined
+  File "game/script.rpy", line 23, in script call
+    call pt1_main
+  File "game/pt1_main.rpy", line 3, in script
+    mc "There was no time before Animus Astrum."
+NameError: name 'playerName' is not defined
 
 -- Full Traceback ------------------------------------------------------------
 
 Full traceback:
-  File "game/script.rpy", line 17, in script
-    default persistent.main_complete = false
-  File "game/script.rpy", line 17, in execute
-    default persistent.main_complete = false
+  File "game/script.rpy", line 23, in script call
+    call pt1_main
+  File "game/pt1_main.rpy", line 3, in script
+    mc "There was no time before Animus Astrum."
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 2586, in execute
+    Say.execute(self)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 623, in execute
+    renpy.exports.say(who, what, *args, **kwargs)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/exports/sayexports.py", line 132, in say
+    who(what, *args, **kwargs)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/character.py", line 1454, in __call__
+    who = self.prefix_suffix("who", self.who_prefix, who, self.who_suffix)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/character.py", line 1369, in prefix_suffix
+    return (sub(prefix) + sub(body) + sub(suffix))
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/character.py", line 1349, in sub
+    return renpy.substitutions.substitute(s, scope=scope, force=force, translate=translate)[0]
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/substitutions.py", line 373, in substitute
+    s = interpolate(s, variables) # type: ignore
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/substitutions.py", line 86, in interpolate
+    raise e
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/substitutions.py", line 78, in interpolate
+    value = renpy.python.py_eval(code, {}, scope)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1218, in py_eval
+    return py_eval_bytecode(code, globals, locals)
   File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1211, in py_eval_bytecode
     return eval(bytecode, globals, locals)
-  File "game/script.rpy", line 17, in <module>
-    default persistent.main_complete = false
-NameError: name 'false' is not defined
+  File "<none>", line 1, in <module>
+NameError: name 'playerName' is not defined
 
 Linux-6.6.88-08646-g082267a5c5ac-x86_64-with-glibc2.36 x86_64
 Ren'Py 8.3.7.25031702
-Delta035 1.0
-Sun Nov 16 02:03:49 2025
+Delta-035 1.0
+Sun Nov 16 11:36:06 2025

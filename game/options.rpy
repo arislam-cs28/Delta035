@@ -12,7 +12,7 @@
 ##
 ## The _() surrounding the string marks it as eligible for translation.
 
-define config.name = _("Delta035")
+define config.name = _("Delta-035")
 
 
 ## Determines if the title given above is shown on the main menu screen. Set
@@ -30,6 +30,15 @@ define config.version = "1.0"
 ## triple-quotes, and leave a blank line between paragraphs.
 
 define gui.about = _p("""
+Credits
+
+- Story & Script: blueheart / Arisha Islam
+
+- Music & Audio: blueheart / Arisha Islam
+
+- Art & Effects: blueheart / Arisha Islam
+
+- Programming: blueheart / Arisha Islam
 """)
 
 
@@ -54,7 +63,7 @@ define config.has_voice = True
 ## To allow the user to play a test sound on the sound or voice channel,
 ## uncomment a line below and use it to set a sample sound to play.
 
-# define config.sample_sound = "sample-sound.ogg"
+define config.sample_sound = "sample-sound.ogg"
 # define config.sample_voice = "sample-voice.ogg"
 
 
@@ -62,7 +71,7 @@ define config.has_voice = True
 ## the player is at the main menu. This file will continue playing into the
 ## game, until it is stopped or another file is played.
 
-# define config.main_menu_music = "main-menu-theme.ogg"
+define config.main_menu_music = "main-menu-theme.ogg"
 
 
 ## Transitions #################################################################

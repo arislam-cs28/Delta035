@@ -1,3 +1,4 @@
 label pt1_main:
-    "It snowed the day she died."
-    
+    show bg game_menu_background
+    mc "There was no time before Animus Astrum."
+
