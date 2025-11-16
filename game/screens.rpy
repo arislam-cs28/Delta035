@@ -1175,6 +1175,7 @@ screen confirm(message, yes_action, no_action):
     key "game_menu" action no_action
 
 
+
 style confirm_frame is gui_frame
 style confirm_prompt is gui_prompt
 style confirm_prompt_text is gui_prompt_text

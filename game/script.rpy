@@ -4,20 +4,18 @@
 # name of the character.
 
 define e = Character("Eileen")
-define mc = Character(_("MC"), color="#8383d8")
+define mc = Character(_("MC"), color="#9393c2")
+
+default ask_triggers = True
 
 
 # The game starts here.
 
 label start:
 
-    # default persistent.timeline = 0
-    # $ persistent.timeline = 0
-
     default persistent.main_complete = False
-    # $ part = 0
 
-    # call trigger()
+    call screen confirm("This game contains material that may be distressing to come players.\n Do you still wish to proceed?", Start(), Quit())
 
     if persistent.main_complete == False:
         call pt1_main
