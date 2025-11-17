@@ -1,26 +1,29 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
 While running game code:
-  File "game/script.rpy", line 27, in script
-    $ player_name = player_name.strip()
-  File "game/script.rpy", line 27, in <module>
-    $ player_name = player_name.strip()
-NameError: name 'player_name' is not defined
+  File "renpy/common/00start.rpy", line 195, in script
+    python:
+  File "renpy/common/00start.rpy", line 196, in <module>
+    renpy.execute_default_statement(True)
+Exception: store.quick_menu is being given a default a second time.
 
 -- Full Traceback ------------------------------------------------------------
 
 Full traceback:
-  File "game/script.rpy", line 27, in script
-    $ player_name = player_name.strip()
+  File "renpy/common/00start.rpy", line 195, in script
+    python:
   File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 834, in execute
     renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
   File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1187, in py_exec_bytecode
     exec(bytecode, globals, locals)
-  File "game/script.rpy", line 27, in <module>
-    $ player_name = player_name.strip()
-NameError: name 'player_name' is not defined
+  File "renpy/common/00start.rpy", line 196, in <module>
+    renpy.execute_default_statement(True)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/exports/statementexports.py", line 372, in execute_default_statement
+    i.execute_default(start)
+  File "game/screens/screens.rpyc", line 266, in execute_default
+Exception: store.quick_menu is being given a default a second time.
 
 Linux-6.6.88-08646-g082267a5c5ac-x86_64-with-glibc2.36 x86_64
 Ren'Py 8.3.7.25031702
 Delta-035 1.0
-Mon Nov 17 00:41:48 2025
+Mon Nov 17 15:32:24 2025

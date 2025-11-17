@@ -18,27 +18,28 @@ label splashscreen:
         $ persistent.playSplashscreen = False
 return
 
-
 label start:
+    $ player_name = renpy.call_screen("name", "What is your name, player?")
+    $ player_name = player_name.strip()
+    if not player_name:
+        $ player_name = "Miriya"
     
-    if persistent.main_complete == False:
+    if not persistent.main_complete:
 
         $ player_name = renpy.call_screen("name", "What is your name, player?")
         $ player_name = player_name.strip()
         if not player_name:
             $ player_name = "Miriya"
-            return
-
         
         call pt1_main
 
+        # $ persistent.main_complete = True
 
-        $ persistent.main_complete = True
-        
         return
 
-    elif persistent.main_complete == True:
-        pass
+    elif persistent.main_complete:
+        call pt1_main
+        return
         
 return
 

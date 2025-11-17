@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/script.rpy", line 39: elif clause expects a non-empty block.
-    elif persistent.main_complete == True:
-                                          ^
+File "game/script.rpy", line 25: Line is indented, but the preceding one-line python statement statement does not expect a block. Please check this line's indentation. You may have forgotten a colon (:).
+    $ player_name = player_name.strip()
+    ^
 
 Ren'Py Version: Ren'Py 8.3.7.25031702
-Mon Nov 17 07:23:53 2025
+Mon Nov 17 15:18:35 2025

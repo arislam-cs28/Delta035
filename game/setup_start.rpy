@@ -1,14 +1,15 @@
 label trigger_warnings:
     show bg defaultbackground
 
-    "This game contains material that may not be suitable for children, the easily disturbed, or those with depression and/or anxiety."
-    "Your safety and mental health comes before anything to us."
-    "Only players who are ."
+    "Hello, player! Here are just a few pointers before you begin:"
+    "This game contains material that may not be suitable for children, those easily disturbed, or those with depression and/or anxiety."
+    "Your safety and mental health come before anything to us. Please check the content warnings at {i}insertsmthidk{i}."
 
     menu:
-        "Do you still wish to proceed, player?"
+        "To begin playing, please affirm that you are at least 13 years of age, and consent to seeing potentially harmful content."
 
-        "Yes":
+        "Yes.":
+            "Well then, have a comfortable playing experience!"
             return
         
     return
