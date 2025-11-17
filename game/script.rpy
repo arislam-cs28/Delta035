@@ -1,6 +1,5 @@
-﻿default player_name = "Mori" # ERROR: AFTER DEFINING NAME HERE, NO OTHER NAME WORKS
+﻿# default player_name = "Mori" # ERROR: AFTER DEFINING NAME HERE, NO OTHER NAME WORKS
 
-define e = Character("Eileen")
 define mc = Character(_("[player_name]"), color="#9393c2")
 
 default persistent.playSplashscreen = None
@@ -10,7 +9,6 @@ default persistent.main_complete = False
 init:
     $ persistent.playSplashscreen = True
     
-
 
 # The game starts here
 
@@ -24,12 +22,14 @@ return
 label start:
     
     if persistent.main_complete == False:
-        
-        call screen name("What is your name, player?", "player_name")
+
+        $ player_name = renpy.call_screen("name", "What is your name, player?")
         $ player_name = player_name.strip()
         if not player_name:
             $ player_name = "Miriya"
+            return
 
+        
         call pt1_main
 
 
@@ -39,7 +39,6 @@ label start:
 
     elif persistent.main_complete == True:
         pass
-
-
+        
 return
 

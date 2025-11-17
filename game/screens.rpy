@@ -1615,7 +1615,7 @@ style slider_slider:
 #########################
 ## Ask useer their name
 #########################
-screen name(prompt=Null, variable_name=Null):
+screen name(prompt=Null):
     style_prefix "name"
     modal True
 
