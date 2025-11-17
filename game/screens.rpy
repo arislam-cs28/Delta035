@@ -296,7 +296,7 @@ screen navigation():
 
         if main_menu:
 
-            textbutton _("Start") action Start()
+            textbutton _("New Game") action Start()
 
         else:
 
@@ -304,7 +304,7 @@ screen navigation():
 
             textbutton _("Save") action ShowMenu("save")
 
-        textbutton _("Load") action ShowMenu("load")
+        textbutton _("Load Game") action ShowMenu("load")
 
         textbutton _("Preferences") action ShowMenu("preferences")
 
@@ -1610,3 +1610,35 @@ style slider_vbox:
 style slider_slider:
     variant "small"
     xsize 900
+
+
+#########################
+## Ask useer their name
+#########################
+screen name(prompt=Null, variable_name=Null):
+    style_prefix "name"
+    modal True
+
+    frame:
+        background Frame("gui/overlay/confirm.png", Borders(25, 25, 25, 25))
+        xalign 0.5
+        yalign 0.5
+        xpadding 30
+        ypadding 30
+
+        vbox:
+            spacing 10
+            text prompt style "name_prompt"
+            input id "name"
+
+style name_prompt is default
+
+style name_prompt:
+    xalign gui.dialogue_text_xalign
+    properties gui.text_properties("name_prompt")
+    color '#962929'
+
+style name:
+    xalign gui.dialogue_text_xalign
+    xmaximum gui.dialogue_width
+

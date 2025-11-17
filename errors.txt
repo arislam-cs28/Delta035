@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/setup_start.rpy", line 17: expected statement.
-    Quit()
-          ^
+File "game/screens.rpy", line 1641: style statement expects a non-empty block.
+    style name:
+               ^
 
 Ren'Py Version: Ren'Py 8.3.7.25031702
-Sun Nov 16 23:43:33 2025
+Mon Nov 17 00:23:53 2025

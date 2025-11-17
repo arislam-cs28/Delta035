@@ -1,8 +1,11 @@
-﻿define e = Character("Eileen")
-define mc = Character(_("MC"), color="#9393c2")
+﻿default player_name = "Mori" # ERROR: AFTER DEFINING NAME HERE, NO OTHER NAME WORKS
 
-default ask_triggers = True
+define e = Character("Eileen")
+define mc = Character(_("[player_name]"), color="#9393c2")
+
 default persistent.playSplashscreen = None
+default persistent.main_complete = False
+
 
 init:
     $ persistent.playSplashscreen = True
@@ -19,8 +22,20 @@ return
 
 
 label start:
+    
     if persistent.main_complete == False:
+        
+        call screen name("What is your name, player?", "player_name")
+        $ player_name = player_name.strip()
+        if not player_name:
+            $ player_name = "Miriya"
+
         call pt1_main
+
+
+        $ persistent.main_complete = True
+        
+        return
 
     elif persistent.main_complete == True:
         pass
