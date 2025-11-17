@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/script.rpy", line 23: if statement expects a non-empty block.
-    if persistent.timeline == 0:
-                                ^
+File "game/setup_start.rpy", line 17: expected statement.
+    Quit()
+          ^
 
 Ren'Py Version: Ren'Py 8.3.7.25031702
-Sun Nov 16 02:03:19 2025
+Sun Nov 16 23:43:33 2025

@@ -3,3 +3,5 @@ label pt1_main:
     
     mc "There was no time before Animus Astrum."
 
+    return
+

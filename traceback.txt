@@ -1,38 +1,32 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
 While running game code:
-  File "game/script.rpy", line 43, in script
-    call screen confirm("This game contains material that may be distressing to come players.\n Do you still wish to proceed?", Start(start2), Quit())
-  File "renpy/common/000statements.rpy", line 663, in execute_call_screen
-    args, kwargs = a.evaluate()
-  File "game/script.rpy", line 43, in <module>
-    call screen confirm("This game contains material that may be distressing to come players.\n Do you still wish to proceed?", Start(start2), Quit())
-NameError: name 'start2' is not defined
+  File "renpy/common/00start.rpy", line 244, in script call
+    call _splashscreen from _call_splashscreen_1
+  File "game/script.rpy", line 15, in script
+    if persistent.playSplashscreen = True:
+SyntaxError: invalid syntax (script.rpy, line 15)
 
 -- Full Traceback ------------------------------------------------------------
 
 Full traceback:
-  File "game/script.rpy", line 43, in script
-    call screen confirm("This game contains material that may be distressing to come players.\n Do you still wish to proceed?", Start(start2), Quit())
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 1987, in execute
-    self.call("execute")
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 1966, in call
-    return renpy.statements.call(method, parsed, *args, **kwargs)
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/statements.py", line 374, in call
-    return method(parsed, *args, **kwargs)
-  File "renpy/common/000statements.rpy", line 663, in execute_call_screen
-    args, kwargs = a.evaluate()
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/parameter.py", line 503, in evaluate
-    value = renpy.python.py_eval(v, locals=scope)
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1218, in py_eval
-    return py_eval_bytecode(code, globals, locals)
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1211, in py_eval_bytecode
-    return eval(bytecode, globals, locals)
-  File "game/script.rpy", line 43, in <module>
-    call screen confirm("This game contains material that may be distressing to come players.\n Do you still wish to proceed?", Start(start2), Quit())
-NameError: name 'start2' is not defined
+  File "renpy/common/00start.rpy", line 244, in script call
+    call _splashscreen from _call_splashscreen_1
+  File "game/script.rpy", line 15, in script
+    if persistent.playSplashscreen = True:
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 1856, in execute
+    if renpy.python.py_eval(condition):
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1216, in py_eval
+    code = py_compile(code, 'eval')
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1153, in py_compile
+    raise e
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1090, in py_compile
+    raise orig_e
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1082, in py_compile
+    tree = compile(source, filename, py_mode, ast.PyCF_ONLY_AST | flags, 1)
+SyntaxError: invalid syntax (script.rpy, line 15)
 
 Linux-6.6.88-08646-g082267a5c5ac-x86_64-with-glibc2.36 x86_64
 Ren'Py 8.3.7.25031702
 Delta-035 1.0
-Sun Nov 16 18:26:39 2025
+Sun Nov 16 23:50:01 2025
