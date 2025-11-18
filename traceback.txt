@@ -1,29 +1,44 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
-While running game code:
-  File "renpy/common/00start.rpy", line 195, in script
-    python:
-  File "renpy/common/00start.rpy", line 196, in <module>
-    renpy.execute_default_statement(True)
-Exception: store.quick_menu is being given a default a second time.
+After initialization, but before game start.
+  File "game/custom_screens.rpy", line 4, in prepare_screen
+    screen name(prompt=Null):
+  File "game/custom_screens.rpy", line 4, in prepare
+    screen name(prompt=Null):
+  File "game/custom_screens.rpy", line 8, in prepare
+    frame:
+  File "game/custom_screens.rpy", line 8, in prepare
+    frame:
+  File "game/custom_screens.rpy", line 9, in <module>
+    background Frame()
+TypeError: __init__() missing 1 required positional argument: 'image'
 
 -- Full Traceback ------------------------------------------------------------
 
 Full traceback:
-  File "renpy/common/00start.rpy", line 195, in script
-    python:
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 834, in execute
-    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1187, in py_exec_bytecode
-    exec(bytecode, globals, locals)
-  File "renpy/common/00start.rpy", line 196, in <module>
-    renpy.execute_default_statement(True)
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/exports/statementexports.py", line 372, in execute_default_statement
-    i.execute_default(start)
-  File "game/screens/screens.rpyc", line 266, in execute_default
-Exception: store.quick_menu is being given a default a second time.
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/bootstrap.py", line 359, in bootstrap
+    renpy.main.main()
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/main.py", line 652, in main
+    run(restart)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/main.py", line 94, in run
+    renpy.display.screen.prepare_screens()
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/display/screen.py", line 1027, in prepare_screens
+    s.ast.prepare_screen()
+  File "game/custom_screens.rpy", line 4, in prepare_screen
+    screen name(prompt=Null):
+  File "game/custom_screens.rpy", line 4, in prepare
+    screen name(prompt=Null):
+  File "game/custom_screens.rpy", line 8, in prepare
+    frame:
+  File "game/custom_screens.rpy", line 8, in prepare
+    frame:
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1211, in py_eval_bytecode
+    return eval(bytecode, globals, locals)
+  File "game/custom_screens.rpy", line 9, in <module>
+    background Frame()
+TypeError: __init__() missing 1 required positional argument: 'image'
 
-Linux-6.6.88-08646-g082267a5c5ac-x86_64-with-glibc2.36 x86_64
+Linux-6.6.99-08726-g28eab9a1f61e-x86_64-with-glibc2.36 x86_64
 Ren'Py 8.3.7.25031702
 Delta-035 1.0
-Mon Nov 17 15:32:24 2025
+Mon Nov 17 23:01:14 2025

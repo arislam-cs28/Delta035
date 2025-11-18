@@ -1,0 +1,1 @@
+define mc = Character(_("[player_name]"), color="#9393c2")
