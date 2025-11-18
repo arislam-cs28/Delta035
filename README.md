@@ -14,7 +14,7 @@ The year is 20XX.
 - **Programming:** blueheart / Arisha Islam
 
 ### Find Me on Social Media
-- **GitHub**:
+- **GitHub**: https://github.com/arislam-cs28 
 - **YouTube**:
 - **Insta**:
 

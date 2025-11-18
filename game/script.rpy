@@ -26,15 +26,18 @@ label start:
     if not persistent.main_complete:
         
         $ part = 0
-
         call pt0_main
+
+        $ part = 1
+        call pt1_main 
+
 
         # $ persistent.main_complete = True
 
         return
 
     elif persistent.main_complete:
-        call pt1_main
+        pass
         
 return
 
