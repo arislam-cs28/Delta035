@@ -1,44 +1,28 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
-After initialization, but before game start.
-  File "game/custom_screens.rpy", line 4, in prepare_screen
-    screen name(prompt=Null):
-  File "game/custom_screens.rpy", line 4, in prepare
-    screen name(prompt=Null):
-  File "game/custom_screens.rpy", line 8, in prepare
-    frame:
-  File "game/custom_screens.rpy", line 8, in prepare
-    frame:
-  File "game/custom_screens.rpy", line 9, in <module>
-    background Frame()
-TypeError: __init__() missing 1 required positional argument: 'image'
+While running game code:
+  File "game/script.rpy", line 29, in script call
+    call pt0_main
+  File "game/pt0_main.rpy", line 6, in script
+    u_od "Doctor. Patient's eyes are open."
+Exception: Sayer 'u_od' is not defined.
 
 -- Full Traceback ------------------------------------------------------------
 
 Full traceback:
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/bootstrap.py", line 359, in bootstrap
-    renpy.main.main()
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/main.py", line 652, in main
-    run(restart)
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/main.py", line 94, in run
-    renpy.display.screen.prepare_screens()
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/display/screen.py", line 1027, in prepare_screens
-    s.ast.prepare_screen()
-  File "game/custom_screens.rpy", line 4, in prepare_screen
-    screen name(prompt=Null):
-  File "game/custom_screens.rpy", line 4, in prepare
-    screen name(prompt=Null):
-  File "game/custom_screens.rpy", line 8, in prepare
-    frame:
-  File "game/custom_screens.rpy", line 8, in prepare
-    frame:
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1211, in py_eval_bytecode
-    return eval(bytecode, globals, locals)
-  File "game/custom_screens.rpy", line 9, in <module>
-    background Frame()
-TypeError: __init__() missing 1 required positional argument: 'image'
+  File "game/script.rpy", line 29, in script call
+    call pt0_main
+  File "game/pt0_main.rpy", line 6, in script
+    u_od "Doctor. Patient's eyes are open."
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 2586, in execute
+    Say.execute(self)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 583, in execute
+    who = eval_who(self.who, self.who_fast)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 472, in eval_who
+    raise Exception("Sayer '%s' is not defined." % who)
+Exception: Sayer 'u_od' is not defined.
 
 Linux-6.6.99-08726-g28eab9a1f61e-x86_64-with-glibc2.36 x86_64
 Ren'Py 8.3.7.25031702
 Delta-035 1.0
-Mon Nov 17 23:01:14 2025
+Wed Nov 19 01:18:52 2025
