@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/script.rpy", line 25: Line is indented, but the preceding one-line python statement statement does not expect a block. Please check this line's indentation. You may have forgotten a colon (:).
-    $ player_name = player_name.strip()
+File "game/pt0_main.rpy", line 26: expected statement.
+    .
     ^
 
 Ren'Py Version: Ren'Py 8.3.7.25031702
-Mon Nov 17 15:18:35 2025
+Thu Nov 20 00:55:25 2025

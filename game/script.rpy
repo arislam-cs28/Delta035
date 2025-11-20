@@ -31,6 +31,13 @@ label start:
         $ part = 1
         call pt1_main 
 
+        # $ part = 2
+        # call pt2_main
+
+        # $ part = 3
+        # call pt3_main
+
+
 
         # $ persistent.main_complete = True
 
