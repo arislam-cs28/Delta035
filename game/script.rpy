@@ -1,19 +1,20 @@
-﻿default persistent.playSplashscreen = None
-# default persistent.main_complete = False
+﻿# default persistent.main_complete = False
 
 
 init:
-    $ persistent.playSplashscreen = True
     default persistent.main_complete = False
+    if not persistent.playedSplashscreen:
+        $ persistent.playedSplashscreen = False
     
+$ persistent.playedSplashscreen = False
 
 # The game starts here
 
 label splashscreen:
-    if persistent.playSplashscreen == True:
+    if not persistent.playedSplashscreen:
         call trigger_warnings
-        $ persistent.playSplashscreen = False
-return
+        $ persistent.playedSplashscreen = True
+    return
 
 label start:
     $ player_name = renpy.call_screen("name", "What is your name, player?")
