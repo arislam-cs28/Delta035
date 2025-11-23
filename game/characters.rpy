@@ -14,8 +14,8 @@ define u_mc = Character(_("ė¢ŧ?¤¥§¦?"), color = "#ffffff")
 ############################## ALL MEDICAL CHARACTERS GO HERE ###################################
 #################################################################################################
 
-# doctor (when name known)
-define doc = Character(_("Dr. Rousseau"), color="#dfd0d0")
+# doctor emory cains (when name known)
+define doc = Character(_("Dr. Cains"), color="#dfd0d0")
 
 # doctor (name unknown)
 define u_doc = Character(_("???"), color="#dfd0d0")

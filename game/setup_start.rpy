@@ -8,7 +8,8 @@ label trigger_warnings:
         "To begin playing, please affirm that you are at least 13 years of age, and consent to seeing potentially harmful content."
 
         "Yes.":
-            "Good luck, {s}player{/s}."
+            "Good luck, player."
             return
         
     return
+

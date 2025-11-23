@@ -1,7 +1,5 @@
-﻿# default persistent.main_complete = False
-
-
-init:
+﻿init:
+    default persistent.playedSplashscreen = None
     default persistent.main_complete = False
     if not persistent.playedSplashscreen:
         $ persistent.playedSplashscreen = False
@@ -17,13 +15,18 @@ label splashscreen:
     return
 
 label start:
+    ###############################################################################
+    ## INITIAL / PRE-GAME SCREENS
+    ###############################################################################    
+
     $ player_name = renpy.call_screen("name", "What is your name, player?")
     $ player_name = player_name.strip()
     if not player_name:
-        $ player_name = "Miriya"
+        $ player_name = "Adele"
 
-    $ part = 0
-    
+    ###############################################################################    
+    ## MAIN ROUTE - INITIAL DELTA-035 PATH
+    ###############################################################################
     if not persistent.main_complete:
         
         $ part = 0
@@ -44,6 +47,10 @@ label start:
 
         return
 
+
+    ###############################################################################    
+    ## ALTERNATE ROUTEs - PASSED DELTA-035's PATH
+    ###############################################################################
     elif persistent.main_complete:
         pass
         
