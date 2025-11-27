@@ -13,6 +13,10 @@ The year is 20XX.
 - **Art & Effects:** blueheart / Arisha Islam
 - **Programming:** blueheart / Arisha Islam
 
+## Resources
+- **Fonts:** Google Fonts
+- **Game Developed With**: Ren'py
+
 ### Find Me on Social Media
 - **GitHub**: https://github.com/arislam-cs28 
 - **YouTube**:
