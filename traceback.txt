@@ -1,41 +1,38 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
 While running game code:
-  File "renpy/common/00start.rpy", line 219, in script call
-    call _load_reload_game from _call__load_reload_game_1
-  File "renpy/common/00keymap.rpy", line 551, in script
-    python hide:
-  File "renpy/common/00keymap.rpy", line 551, in <module>
-    python hide:
-  File "renpy/common/00keymap.rpy", line 565, in _execute_python_hide
-    renpy.load(renpy.session["_reload_slot"])
-FileNotFoundError: [Errno 2] No such file or directory: '/home/arislamcs28/.renpy/Delta035-1763271369/sync/_reload-1-LT1.save'
+  File "game/script.rpy", line 33, in script call
+    call pt0_main
+  File "game/pt0_main.rpy", line 20, in script
+    call screen title_drop
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+Exception: Screen title_drop is not known.
+
 
 -- Full Traceback ------------------------------------------------------------
 
 Full traceback:
-  File "renpy/common/00start.rpy", line 219, in script call
-    call _load_reload_game from _call__load_reload_game_1
-  File "renpy/common/00keymap.rpy", line 551, in script
-    python hide:
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 834, in execute
-    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/python.py", line 1187, in py_exec_bytecode
-    exec(bytecode, globals, locals)
-  File "renpy/common/00keymap.rpy", line 551, in <module>
-    python hide:
-  File "renpy/common/00keymap.rpy", line 565, in _execute_python_hide
-    renpy.load(renpy.session["_reload_slot"])
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/loadsave.py", line 832, in load
-    log_data, signature = location.load(filename)
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/savelocation.py", line 585, in load
-    return l.load(slotname) # type: ignore
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/savelocation.py", line 334, in load
-    with zipfile.ZipFile(filename, "r") as zf:
-  File "lib/python3.9/zipfile.py", line 1239, in __init__
-FileNotFoundError: [Errno 2] No such file or directory: '/home/arislamcs28/.renpy/Delta035-1763271369/sync/_reload-1-LT1.save'
+  File "game/script.rpy", line 33, in script call
+    call pt0_main
+  File "game/pt0_main.rpy", line 20, in script
+    call screen title_drop
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 1987, in execute
+    self.call("execute")
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 1966, in call
+    return renpy.statements.call(method, parsed, *args, **kwargs)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/statements.py", line 374, in call
+    return method(parsed, *args, **kwargs)
+  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
+    store._return = renpy.call_screen(name, *args, **kwargs)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/exports/statementexports.py", line 331, in call_screen
+    renpy.exports.show_screen(_screen_name, *args, _transient=True, **kwargs)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/display/screen.py", line 1328, in show_screen
+    raise Exception("Screen %s is not known.\n" % (name[0],))
+Exception: Screen title_drop is not known.
+
 
 Linux-6.6.99-08726-g28eab9a1f61e-x86_64-with-glibc2.36 x86_64
 Ren'Py 8.3.7.25031702
 Delta-035 1.0
-Fri Nov 21 23:24:45 2025
+Thu Nov 27 22:03:19 2025
