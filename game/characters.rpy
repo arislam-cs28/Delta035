@@ -21,5 +21,4 @@ define doc = Character(_("Dr. Cains"), color="#dfd0d0")
 define u_doc = Character(_("???"), color="#dfd0d0")
 
 # another doctor (name unknown)
-
 define u_od = Character(_("???"), color="#db7b7b")
