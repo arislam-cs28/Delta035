@@ -15,10 +15,17 @@ define u_mc = Character(_("ė¢ŧ?¤¥§¦?"), color = "#ffffff")
 #################################################################################################
 
 # doctor emory cains (when name known)
-define doc = Character(_("Dr. Cains"), color="#dfd0d0")
+define em = Character(_("Dr. Cains"), color="#ad3f3f")
 
-# doctor (name unknown)
-define u_doc = Character(_("???"), color="#dfd0d0")
+
+#################################################################################################
+######################## >> ALL UNKNOWN MEDICAL CHARACTERS GO HERE ##############################
+#################################################################################################
+# og doctor (name unknown)
+define u_doc = Character(_("Doctor (?)"), color="#88ec95")
 
 # another doctor (name unknown)
-define u_od = Character(_("???"), color="#db7b7b")
+define u_od = Character(_("Assistant (?)"), color="#db7b7b")
+
+# emory cains when he's unknown and an intern
+define u_em = Character(_("???"), color="#8b87e3")

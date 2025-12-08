@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/custom_screens.rpy", line 34: 'background' is not a keyword argument or valid child of the screen statement.
-    background Frame("gui/game_menu.png")
-              ^
+File "game/pt0_main.rpy", line 139: end of line expected.
+    jump pt0_screen;
+                   ^
 
 Ren'Py Version: Ren'Py 8.3.7.25031702
-Thu Nov 27 21:49:39 2025
+Mon Dec  8 02:10:02 2025

@@ -1,38 +1,74 @@
 ﻿I'm sorry, but an uncaught exception occurred.
 
-While running game code:
+While processing text tag {/i} in '{/i}...knew who he was.{/i}'.:
   File "game/script.rpy", line 33, in script call
     call pt0_main
-  File "game/pt0_main.rpy", line 20, in script
-    call screen title_drop
-  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
-    store._return = renpy.call_screen(name, *args, **kwargs)
-Exception: Screen title_drop is not known.
-
+  File "game/pt0_main.rpy", line 125, in script
+    "{/i}...knew who he was.{/i}"
+Exception: '/i' closes a text tag that isn't open.
 
 -- Full Traceback ------------------------------------------------------------
 
 Full traceback:
   File "game/script.rpy", line 33, in script call
     call pt0_main
-  File "game/pt0_main.rpy", line 20, in script
-    call screen title_drop
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 1987, in execute
-    self.call("execute")
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 1966, in call
-    return renpy.statements.call(method, parsed, *args, **kwargs)
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/statements.py", line 374, in call
-    return method(parsed, *args, **kwargs)
-  File "renpy/common/000statements.rpy", line 671, in execute_call_screen
-    store._return = renpy.call_screen(name, *args, **kwargs)
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/exports/statementexports.py", line 331, in call_screen
-    renpy.exports.show_screen(_screen_name, *args, _transient=True, **kwargs)
-  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/display/screen.py", line 1328, in show_screen
-    raise Exception("Screen %s is not known.\n" % (name[0],))
-Exception: Screen title_drop is not known.
-
+  File "game/pt0_main.rpy", line 125, in script
+    "{/i}...knew who he was.{/i}"
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 2586, in execute
+    Say.execute(self)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ast.py", line 623, in execute
+    renpy.exports.say(who, what, *args, **kwargs)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/exports/sayexports.py", line 132, in say
+    who(what, *args, **kwargs)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/character.py", line 1471, in __call__
+    self.do_display(who, what, cb_args=self.cb_args, dtt=dtt, **display_args)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/character.py", line 1117, in do_display
+    display_say(who,
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/character.py", line 814, in display_say
+    rv = renpy.ui.interact(mouse='say', type=type, roll_forward=roll_forward)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/ui.py", line 301, in interact
+    rv = renpy.game.interface.interact(roll_forward=roll_forward, **kwargs)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/display/core.py", line 2218, in interact
+    repeat, rv = self.interact_core(preloads=preloads, trans_pause=trans_pause, pause=pause, pause_start=pause_start, pause_modal=pause_modal, **kwargs) # type: ignore
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/display/core.py", line 2882, in interact_core
+    self.draw_screen(root_widget, fullscreen_video, (not fullscreen_video) or video_frame_drawn)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/display/core.py", line 1384, in draw_screen
+    surftree = renpy.display.render.render_screen(
+  File "render.pyx", line 486, in renpy.display.render.render_screen
+  File "render.pyx", line 260, in renpy.display.render.render
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/display/layout.py", line 900, in render
+    surf = render(child, width, height, cst, cat)
+  File "render.pyx", line 170, in renpy.display.render.render
+  File "render.pyx", line 260, in renpy.display.render.render
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/display/layout.py", line 900, in render
+    surf = render(child, width, height, cst, cat)
+  File "render.pyx", line 170, in renpy.display.render.render
+  File "render.pyx", line 260, in renpy.display.render.render
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/display/layout.py", line 900, in render
+    surf = render(child, width, height, cst, cat)
+  File "render.pyx", line 170, in renpy.display.render.render
+  File "render.pyx", line 260, in renpy.display.render.render
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/display/screen.py", line 755, in render
+    child = renpy.display.render.render(self.child, w, h, st, at)
+  File "render.pyx", line 170, in renpy.display.render.render
+  File "render.pyx", line 260, in renpy.display.render.render
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/display/layout.py", line 900, in render
+    surf = render(child, width, height, cst, cat)
+  File "render.pyx", line 170, in renpy.display.render.render
+  File "render.pyx", line 260, in renpy.display.render.render
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/display/layout.py", line 1457, in render
+    surf = render(child,
+  File "render.pyx", line 170, in renpy.display.render.render
+  File "render.pyx", line 260, in renpy.display.render.render
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/text/text.py", line 2627, in render
+    virtual_layout = Layout(self, width, height, renders, drawable_res=False, size_only=True)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/text/text.py", line 739, in __init__
+    self.paragraphs = self.segment(text.tokens, style, renders, text)
+  File "/home/arislamcs28/renpy-8.3.7-sdk/renpy/text/text.py", line 1285, in segment
+    raise Exception("%r closes a text tag that isn't open." % text)
+Exception: '/i' closes a text tag that isn't open.
 
 Linux-6.6.99-08726-g28eab9a1f61e-x86_64-with-glibc2.36 x86_64
 Ren'Py 8.3.7.25031702
 Delta-035 1.0
-Thu Nov 27 22:03:19 2025
+Mon Dec  8 02:05:47 2025
