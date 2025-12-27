@@ -2,9 +2,9 @@
 errors listed below, and try again.
 
 
-File "game/pt0_main.rpy", line 139: end of line expected.
-    jump pt0_screen;
-                   ^
+File "game/pt0_main.rpy", line 141: expected simple expression
+    stop music fadeout
+                      ^
 
 Ren'Py Version: Ren'Py 8.3.7.25031702
-Mon Dec  8 02:10:02 2025
+Fri Dec 26 20:38:06 2025

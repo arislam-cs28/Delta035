@@ -1,6 +1,6 @@
 label pt0_main:
     # scene window_focused
-    # play music dark_pt0
+    play music "audio/dark_01.mp3" volume 0.5
     # play beeping_segment
     # DELETE ANY LONG COMMENTS WHEN YOU ACTUALLY ADD THE BACKGROUNDS, SOUND EFFECTS, ETC
 
@@ -39,9 +39,9 @@ label pt0_main:
     # beating over and over again. in the background, doctors speak about the body with clinical jargon. 
 
     u_doc "{i}Come in and tell me the patient's conditions.{/i}"
-    u_od "{i}He's asleep and in stable conditions. Heart's going at 65 BPM. All ready for surgical operations.{/i}"
-    u_doc "{i}Good. Clean his body, then hand me the scalpel.{/i}"
-    u_od "{i}Of course, doc. We'll get right on it. Should only take 5.{/i}"
+    u_od "{i}He's asleep and in stable conditions. Heart's going at 65 BPM. Prepared for operation.{/i}"
+    u_doc "{i}Thank you. Clean his body and hand me the scalpel.{/i}"
+    u_od "{i}Of course, doc. We'll get right on it. Will only take 5.{/i}"
 
     "Where am I?"
     "It... hurts..."
@@ -49,7 +49,7 @@ label pt0_main:
     # flash of a body on a table before going black again <maybe like a small animation>
     
     u_doc "{i}Incision's been made. Is Nolan's heart beating properly?{/i}"
-    u_od "{i}It's perfectly stable. We're ready to continue.{/i}"
+    u_od "{i}Perfectly stable. As is the patient. We're ready for transfer.{/i}"
 
     "I wanna go home."
     "Home?"
@@ -99,7 +99,7 @@ label pt0_two:
     u_doc "Don't worry, kiddo. No need to be afraid."
     u_mc "M...kay...?"
 
-    "The ceiling is three feet high. The doctor's sixteen inches from me. The other man's loud, real loud."
+    "The ceiling is three feet high. Sixteen. Sixteen. The man in the white suit. Doctor. The doctor's sixteen inches from me. The other man's loud, real loud."
     "I can't breathe. Where am I?"
 
     u_od "Your heart is beating really fast. Breathe, slowly. Do you know who I am? Or The doctor? Or..."
@@ -117,15 +117,16 @@ label pt0_two:
     u_em "Welcome to the world, 001."
 
     # delta's eyes stare up at the screen, wide and clear and unblinking
-    "I don't know who that is, but his voice is soothin'. I like it. I feel like it sound's like someone's."
-    "I just can't remember whose, but I think they'd be nice together..."
+    "I don't know that man. I don't know him. But his voice— It's soothin. I like it. I've heard it somewhere before."
+    "But I can't remember where. Or when."
     "I wish I..."
 
     # show emory's eyes, soft and gentle upon seeing delta, his slightly confused furrow in the brows looking maddening
     "{i}...knew who he was.{/i}"
+    "His hands are touching mine. They're warm. {i}He's warm.{/i} Real warm."
 
-    u_em "I hope we get along well, 001."
-    u_mc "Yessir."
+    u_em "Well then, I hope we get along well, 001."
+    u_mc "...Yes. Get along."
 
     jump pt0_three
 
@@ -136,6 +137,7 @@ label pt0_three:
     "My heart feels weird."
     "But the snow still falls."
     "The snow still falls."
+    stop music fadeout 1.0
     jump pt0_screen
 
 

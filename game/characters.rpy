@@ -15,7 +15,7 @@ define u_mc = Character(_("ė¢ŧ?¤¥§¦?"), color = "#ffffff")
 #################################################################################################
 
 # doctor emory cains (when name known)
-define em = Character(_("Dr. Cains"), color="#ad3f3f")
+define cai = Character(_("Dr. Cains"), color="#ad3f3f")
 
 
 #################################################################################################
