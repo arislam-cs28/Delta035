@@ -7,6 +7,7 @@ label pt0_main:
     # lighting flashes in a window which is seen from the pov of a person 
     # laying on a hospital bed (hospital bed is unfocused, window is in focus)
     "Why isn't the sky white even when it snows?"
+    # mom liked to ask why god didn't respond even as his children were dying
     "It's blue, instead... The blue is sinkin' into the fluffy white."
     "The ground outside looks like it's covered by a pile of blankets. I wanna swim in it."
     "Papa said the snow's real soft. And cold."
