@@ -1,44 +1,46 @@
-2025-12-29 15:59:53 UTC
-Linux-6.6.99-08726-g28eab9a1f61e-x86_64-with-glibc2.36
-Ren'Py 8.3.7.25031702
+2026-08-29 14:49:58 UTC
+Windows-11-10.0.26200-SP0
+Ren'Py 8.5.2.26010301
 
-Early init took 0.07s
-Loading error handling took 0.04s
-Loading script took 0.15s
-Loading save slot metadata took 0.04s
-Loading persistent took 0.00s
-Running init code took 0.06s
-Loading analysis data took 0.03s
-Analyze and compile ATL took 0.00s
-Reloading save slot metadata took 0.02s
-Index archives took 0.00s
-Dump and make backups took 0.04s
-Cleaning cache took 0.00s
-Making clean stores took 0.00s
-Initial gc took 0.04s
-DPI scale factor: 1.000000
-Creating interface object took 0.00s
-Cleaning stores took 0.00s
-Init translation took 0.00s
-Build styles took 0.00s
-Load screen analysis took 0.04s
-Analyze screens took 0.00s
-Save screen analysis took 0.00s
-Prepare screens took 0.09s
-Save pyanalysis. took 0.00s
-Save bytecode. took 0.00s
-Running _start took 0.00s
-Interface start took 0.39s
+Early init took 50 ms
+Loading error handling took 184 ms
+Loading script took 1168 ms
+Loading save slot metadata took 225 ms
+Loading persistent took 1 ms
+Running init code took 79 ms
+Loading analysis data took 30 ms
+Analyze and compile ATL took 3 ms
+Reloading save slot metadata took 3 ms
+Backing up script files to 'C:\\Users\\arish\\AppData\\Roaming/RenPy/backups\\Delta035':
+Dump and make backups took 61 ms
+Cleaning cache took 1 ms
+Making clean stores took 2 ms
+Initial gc took 54 ms
+DPI scale factor: 1.250000
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: b"Couldn't load nvlib." (can be ignored)
+Creating interface object took 2 ms
+Init translation took 0 ms
+Cleaning stores took 0 ms
+Load screen analysis took 20 ms
+Analyze screens took 13 ms
+Save screen analysis took 10 ms
+Save pyanalysis took 5 ms
+Save bytecode took 23 ms
+Running _start took 0 ms
+Interface start took 221 ms
 
 Initializing gl2 renderer:
-primary display bounds: (0, 0, 1920, 1080)
+primary display bounds: (0, 0, 1920, 1200)
 swap interval: 1 frames
 Windowed mode.
-Vendor: "b'Mesa/X.org'"
-Renderer: b'llvmpipe (LLVM 15.0.6, 256 bits)'
-Version: b'4.5 (Compatibility Profile) Mesa 22.3.6'
-Display Info: None
-Screen sizes: virtual=(1920, 1080) physical=(1724, 970) drawable=(1724, 970)
+Vendor: 'ATI Technologies Inc.'
+Renderer: 'AMD Radeon(TM)  860M Graphics'
+Version: '4.6.0 Compatibility Profile Context 25.20.24.03.251024'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1200, 'refresh_rate': 60, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Screen sizes: virtual=(1920, 1080) physical=(1818, 1023) drawable=(1818, 1023)
 Maximum texture size: 4096x4096
-Screen sizes: virtual=(1920, 1080) physical=(1725, 970) drawable=(1725, 970)
-Maximum texture size: 4096x4096
+Cleaning stores took 0 ms
+Load screen analysis took 42 ms
+Analyze screens took 0 ms
+Running _start took 2 ms
